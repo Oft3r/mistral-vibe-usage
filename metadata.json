@@ -1,0 +1,9 @@
+{
+  "uuid": "mistral-vibe-usage@local",
+  "name": "Mistral Vibe Usage Monitor",
+  "description": "Shows your monthly Mistral Vibe usage and the time until reset in the top bar. Reads the data from the admin panel using your admin.mistral.ai session cookie.",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "url": "",
+  "settings-schema": "org.gnome.shell.extensions.mistral-vibe-usage",
+  "version-name": "0.2.0"
+}

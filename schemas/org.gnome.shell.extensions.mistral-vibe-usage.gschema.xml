@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mistral-vibe-usage"
+          path="/org/gnome/shell/extensions/mistral-vibe-usage/">
+    <key name="session-cookie" type="s">
+      <default>''</default>
+      <summary>Mistral admin session cookie</summary>
+      <description>The ory_session_… cookie (name=value) from an authenticated admin.mistral.ai session. Used to read Vibe usage from the internal dashboard API.</description>
+    </key>
+    <key name="poll-seconds" type="i">
+      <range min="30" max="3600"/>
+      <default>300</default>
+      <summary>Refresh interval</summary>
+    </key>
+  </schema>
+</schemalist>

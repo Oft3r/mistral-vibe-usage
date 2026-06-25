@@ -1,0 +1,10 @@
+# Claude Code local settings
+.claude/
+
+# Compiled GSettings schema (regenerated with glib-compile-schemas)
+schemas/gschemas.compiled
+
+# Editor / OS junk
+*~
+*.swp
+.DS_Store
