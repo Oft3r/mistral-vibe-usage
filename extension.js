@@ -205,14 +205,14 @@ class MistralVibeIndicator extends PanelMenu.Button {
 
     _buildMenu() {
         const item = new PopupMenu.PopupBaseMenuItem({reactive: false, can_focus: false});
-        const root = new St.BoxLayout({vertical: true, style_class: 'cu-popup'});
+        const root = new St.BoxLayout({orientation: Clutter.Orientation.VERTICAL, style_class: 'cu-popup'});
         item.add_child(root);
         this.menu.addMenuItem(item);
 
         const header = new St.BoxLayout({style_class: 'cu-header'});
         this._cat = new CatAnimation(`${this._path}/icons/cat`, 83, 40);
         header.add_child(this._cat);
-        const who = new St.BoxLayout({vertical: true, x_expand: true});
+        const who = new St.BoxLayout({orientation: Clutter.Orientation.VERTICAL, x_expand: true});
         this._title = new St.Label({text: 'Mistral Vibe', style_class: 'cu-title'});
         this._subtitle = new St.Label({text: 'monthly usage', style_class: 'cu-subtitle'});
         who.add_child(this._title);
